@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta_title_gallery">Gallery - Dr_xumoyun</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <style>
+        .gallery-section {
+            padding-top: 120px;
+            min-height: calc(100vh - 200px);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .gallery-item {
+            background-color: var(--bg-surface);
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+        }
+
+        .ba-container {
+            position: relative;
+            width: 100%;
+            height: 300px; /* Default height */
+            background-color: var(--bg-main);
+        }
+
+        .ba-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .ba-split {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .gallery-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .gallery-info h3 {
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Dr_xumoyun Logo" style="height: 40px; width: auto; object-fit: contain;">
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html#home" data-i18n="nav_home">Home</a>
+                <a href="index.html#services" data-i18n="nav_services">Services</a>
+                <a href="index.html#doctor" data-i18n="nav_doctor">About Doctor</a>
+                <a href="gallery.html" class="active" data-i18n="nav_gallery">Gallery</a>
+                <a href="index.html#media" data-i18n="nav_video">Videos</a>
+            </div>
+
+            <div class="nav-actions">
+                <select id="lang-switcher" class="lang-select">
+                    <option value="uz">UZ</option>
+                    <option value="ru">RU</option>
+                    <option value="en">EN</option>
+                    <option value="kr">KR</option>
+                </select>
+                <a href="index.html#home" class="btn btn-primary" data-i18n="book_now">Book Appointment</a>
+            </div>
+            
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section">
+        <div class="container">
+            <div class="section-header reveal fade-up">
+                <h2 data-i18n="gallery_title">Before & After Gallery</h2>
+                <p data-i18n="gallery_subtitle">Real results from our satisfied patients</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Item 1 -->
+                <div class="gallery-item reveal fade-up">
+                    <div class="ba-split">
+                        <img src="assets/images/ba_1.png" alt="Before/After 1" onerror="this.src='https://placehold.co/600x400/171a18/2edb8e?text=Before/After+Placeholder'">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item1_title">Teeth Whitening</h3>
+                        <p data-i18n="gallery_item1_desc">Complete stain removal and professional whitening</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item reveal fade-up" style="transition-delay: 100ms;">
+                    <div class="ba-split">
+                        <img src="assets/images/ba_2.png" alt="Before/After 2" onerror="this.src='https://placehold.co/600x400/171a18/2edb8e?text=Before/After+Placeholder'">
+                    </div>
+                    <div class="gallery-info">
+                        <h3 data-i18n="gallery_item2_title">Cavity Filling</h3>
+                        <p data-i18n="gallery_item2_desc">Aesthetic composite restoration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Dr_xumoyun</h3>
+                <p data-i18n="footer_text">Exceptional dental care in Fergana.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html" data-i18n="nav_home">Home</a>
+                <a href="gallery.html" data-i18n="nav_gallery">Gallery</a>
+                <a href="admin.html">Admin</a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Dr. Humoyun. All rights reserved. <span data-i18n="seo_domain">dr.humoyun.com</span></p>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Inject missing dictionary values dynamically into existing translations
+        if(typeof translations !== 'undefined') {
+            translations.uz.meta_title_gallery = "Galereya | Dr_xumoyun";
+            translations.uz.gallery_title = "Oldin va Keyin";
+            translations.uz.gallery_subtitle = "Bemorlarimizning haqiqiy natijalari";
+            translations.uz.gallery_item1_title = "Tish Oqartirish";
+            translations.uz.gallery_item1_desc = "Dog'larni to'liq tozalash va professional oqartirish";
+            translations.uz.gallery_item2_title = "Karies Davosi";
+            translations.uz.gallery_item2_desc = "Estetik kompozit restavratsiya";
+
+            translations.en.meta_title_gallery = "Gallery | Dr_xumoyun";
+            translations.en.gallery_title = "Before & After Gallery";
+            translations.en.gallery_subtitle = "Real results from our satisfied patients";
+            translations.en.gallery_item1_title = "Teeth Whitening";
+            translations.en.gallery_item1_desc = "Complete stain removal and professional whitening";
+            translations.en.gallery_item2_title = "Cavity Filling";
+            translations.en.gallery_item2_desc = "Aesthetic composite restoration";
+
+            translations.ru.meta_title_gallery = "Галерея | Dr_xumoyun";
+            translations.ru.gallery_title = "До и После";
+            translations.ru.gallery_subtitle = "Реальные результаты наших пациентов";
+            translations.ru.gallery_item1_title = "Отбеливание зубов";
+            translations.ru.gallery_item1_desc = "Полное удаление пятен и профессиональное отбеливание";
+            translations.ru.gallery_item2_title = "Лечение кариеса";
+            translations.ru.gallery_item2_desc = "Эстетическая композитная реставрация";
+
+            translations.kr.meta_title_gallery = "갤러리 | Dr_xumoyun";
+            translations.kr.gallery_title = "전 & 후 갤러리";
+            translations.kr.gallery_subtitle = "만족한 환자들의 실제 결과";
+            translations.kr.gallery_item1_title = "치아 미백";
+            translations.kr.gallery_item1_desc = "완벽한 얼룩 제거 및 전문 미백";
+            translations.kr.gallery_item2_title = "충치 치료";
+            translations.kr.gallery_item2_desc = "심미적인 복합 레진 수복";
+            
+            // Re-run localization to pick up new dictionary items if already loaded
+            const currentLang = localStorage.getItem('site_lang') || 'uz';
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang] && translations[currentLang][key]) {
+                    el.textContent = translations[currentLang][key];
+                }
+            });
+        }
+    </script>
+</body>
+</html>

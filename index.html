@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dr. Humoyun Yuliqov - Modern Dental Clinic in Fergana. Professional dental care, since 2018.">
+    <title data-i18n="meta_title">Dr_xumoyun | Modern Dental Clinic</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="smooth-scroll">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Dr_xumoyun Logo" style="height: 40px; width: auto; object-fit: contain;">
+            </a>
+            
+            <div class="nav-links">
+                <a href="#home" data-i18n="nav_home">Home</a>
+                <a href="#services" data-i18n="nav_services">Services</a>
+                <a href="#doctor" data-i18n="nav_doctor">About Doctor</a>
+                <a href="gallery.html" data-i18n="nav_gallery">Gallery</a>
+                <a href="#media" data-i18n="nav_video">Videos</a>
+            </div>
+
+            <div class="nav-actions">
+                <select id="lang-switcher" class="lang-select">
+                    <option value="uz">UZ</option>
+                    <option value="ru">RU</option>
+                    <option value="en">EN</option>
+                    <option value="kr">KR</option>
+                </select>
+                <button class="btn btn-primary" id="open-booking-nav" data-i18n="book_now">Book Appointment</button>
+            </div>
+            
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="container hero-content reveal fade-up">
+            <h1 data-i18n="hero_title">Perfect Your Smile With Modern Dental Care</h1>
+            <p data-i18n="hero_subtitle">Professional dentistry by Dr. Humoyun in Fergana. Bringing confidence and health to your smile since 2018.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary btn-large" id="open-booking-hero" data-i18n="book_now">Book Appointment</button>
+                <a href="#services" class="btn btn-outline btn-large" data-i18n="explore_services">Explore Services</a>
+            </div>
+        </div>
+        <div class="hero-bg-accent"></div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header reveal fade-up">
+                <h2 data-i18n="services_title">Our Services</h2>
+                <p data-i18n="services_subtitle">Comprehensive dental care tailored for you</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card reveal fade-up">
+                    <div class="card-icon">🦷</div>
+                    <h3 data-i18n="service_1_title">General Dentistry</h3>
+                    <p data-i18n="service_1_desc">Routine checkups, cleanings, and preventative care to maintain your oral health.</p>
+                </div>
+                <div class="service-card reveal fade-up" style="transition-delay: 100ms;">
+                    <div class="card-icon">✨</div>
+                    <h3 data-i18n="service_2_title">Teeth Whitening</h3>
+                    <p data-i18n="service_2_desc">Professional whitening treatments for a brighter, more confident smile.</p>
+                </div>
+                <div class="service-card reveal fade-up" style="transition-delay: 200ms;">
+                    <div class="card-icon">🛡️</div>
+                    <h3 data-i18n="service_3_title">Restorative Dentistry</h3>
+                    <p data-i18n="service_3_desc">Fillings, crowns, and root canals using the latest pain-free technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Doctor Section -->
+    <section id="doctor" class="section doctor-section">
+        <div class="container doctor-wrapper reveal fade-up">
+            <div class="doctor-image-wrapper">
+                <!-- Placeholder for Doctor Image -->
+                <div class="image-placeholder">
+                    <img src="assets/images/doctor.jpg" alt="Dr. Humoyun Yuliqov" onerror="this.src='https://placehold.co/400x500/171a18/2edb8e?text=Upload+Doctor+Image'">
+                </div>
+                <div class="experience-badge">
+                    <span class="years">5+</span>
+                    <span class="text" data-i18n="years_exp">Years Experience</span>
+                </div>
+            </div>
+            
+            <div class="doctor-info">
+                <h2 data-i18n="doctor_name">Dr. Humoyun Yuliqov</h2>
+                <h4 class="profession" data-i18n="doctor_profession">Dentist</h4>
+                
+                <p class="bio" data-i18n="doctor_bio">Dedicated to providing top-quality dental care in a comfortable environment. Experienced since 2018 in modern dental procedures.</p>
+                
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <span class="icon">📍</span>
+                        <div class="detail-text">
+                            <span class="label" data-i18n="location_label">Location</span>
+                            <span class="value" data-i18n="location_value">Fergana, Uzbekistan</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="icon">📞</span>
+                        <div class="detail-text">
+                            <span class="label" data-i18n="phone_label">Phone</span>
+                            <a href="tel:+998911111207" class="value">+998 91 111 12 07</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media" class="section media-section">
+        <div class="container">
+            <div class="section-header reveal fade-up">
+                <h2 data-i18n="media_title">Our Process</h2>
+                <p data-i18n="media_subtitle">Watch our modern dental procedures</p>
+            </div>
+            
+            <div class="video-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <!-- Uploaded Before/After Teeth Images -->
+                <div class="video-card reveal fade-up" style="aspect-ratio: auto; min-height: 400px;">
+                    <img src="assets/images/ba_1.png" alt="Tishlarni Davolash Jarayoni 1" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="video-card reveal fade-up" style="aspect-ratio: auto; min-height: 400px; transition-delay: 100ms;">
+                    <img src="assets/images/ba_2.png" alt="Tishlarni Davolash Jarayoni 2" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Dr_xumoyun</h3>
+                <p data-i18n="footer_text">Exceptional dental care in Fergana.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home" data-i18n="nav_home">Home</a>
+                <a href="gallery.html" data-i18n="nav_gallery">Gallery</a>
+                <a href="admin.html">Admin</a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Dr. Humoyun. All rights reserved. <span data-i18n="seo_domain">dr.humoyun.com</span></p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 data-i18n="form_title">Book an Appointment</h2>
+            <p data-i18n="form_subtitle">Fill out the form to schedule your visit.</p>
+            
+            <form id="appointment-form">
+                <div class="form-group">
+                    <label for="patient-name" data-i18n="label_name">Full Name</label>
+                    <input type="text" id="patient-name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="patient-phone" data-i18n="label_phone">Phone Number</label>
+                    <input type="tel" id="patient-phone" required placeholder="+998 90 000 00 00">
+                </div>
+                <div class="form-group">
+                    <label for="treatment-type" data-i18n="label_treatment">Symptoms / Treatment</label>
+                    <select id="treatment-type" required>
+                        <option value="" disabled selected data-i18n="select_treatment">Select treatment type</option>
+                        <option value="Consultation" data-price="$20">Consultation</option>
+                        <option value="Whitening" data-price="$100">Teeth Whitening</option>
+                        <option value="Filling" data-price="$50">Cavity Filling</option>
+                        <option value="Cleaning" data-price="$40">Deep Cleaning</option>
+                    </select>
+                </div>
+                <div class="price-estimate" id="price-display">
+                    <span data-i18n="est_price">Estimated Price:</span> <strong id="price-val">-</strong>
+                </div>
+                <div class="form-group">
+                    <label for="appointment-date" data-i18n="label_date">Date</label>
+                    <input type="date" id="appointment-date" required>
+                </div>
+                <div class="form-group">
+                    <label for="appointment-time" data-i18n="label_time">Time</label>
+                    <input type="time" id="appointment-time" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full" data-i18n="submit_form">Confirm Appointment</button>
+            </form>
+            <div id="form-success" class="form-success hidden">
+                <div class="success-icon">✓</div>
+                <h3 data-i18n="success_title">Appointment Requested!</h3>
+                <p data-i18n="success_desc">We will contact you shortly to confirm your booking.</p>
+                <button class="btn btn-outline" id="close-success">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+</html>

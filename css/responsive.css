@@ -1,0 +1,116 @@
+/* =========================================
+   RESPONSIVE DESIGN (MEDIA QUERIES)
+   ========================================= */
+
+/* Large Tablets & Small Desktops */
+@media screen and (max-width: 1024px) {
+    .container {
+        padding: 0 5%;
+    }
+    
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+    
+    .doctor-wrapper {
+        gap: 40px;
+    }
+}
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .doctor-wrapper {
+        flex-direction: column;
+    }
+    
+    .doctor-image-wrapper {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .nav-links, .nav-actions {
+        display: none;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    /* Mobile Menu Active State */
+    .nav-wrapper.mobile-active .nav-links {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--bg-surface);
+        padding: 20px;
+        border-bottom: 1px solid var(--border-color);
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .nav-wrapper.mobile-active .nav-actions {
+        display: flex;
+        position: absolute;
+        top: calc(100% + 220px);
+        left: 0;
+        width: 100%;
+        background-color: var(--bg-surface);
+        padding: 20px;
+        justify-content: center;
+        border-bottom: 1px solid var(--border-color);
+    }
+}
+
+/* Mobile Devices */
+@media screen and (max-width: 480px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero p {
+        font-size: 1.1rem;
+    }
+    
+    .hero-actions {
+        flex-direction: column;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .section-header h2 {
+        font-size: 2rem;
+    }
+    
+    .doctor-info h2 {
+        font-size: 2.2rem;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .footer-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
